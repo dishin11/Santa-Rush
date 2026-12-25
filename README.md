@@ -1,8 +1,8 @@
-# Santa's Christmas Delivery Adventure 🎅🎄
+# Santa's Christmas Delivery Adventure 
 
 > **"Deliver Christmas Joy. Complete Your Mission. Unlock Exclusive Rewards!"**
 
-An interactive 90-second Christmas browser game built with **HTML5, CSS3, and Vanilla JavaScript**. Fly Santa's sleigh, deliver 30 gifts, collect 8 magical stars, pick 1 product (`🍫 Chocolate`, `🍪 Biscuits`, or `🧇 Wafers`), and unlock **FREE DELIVERY + ₹10–₹20 OFF**!
+An interactive 90-second Christmas browser game built with **HTML5, CSS3, and Vanilla JavaScript**. Fly Santa's sleigh, deliver 30 gifts, collect 8 magical stars, pick 1 product (` Chocolate`, ` Biscuits`, or ` Wafers`), and unlock **FREE DELIVERY + ₹10–₹20 OFF**!
 
 ---
 
@@ -49,7 +49,7 @@ Christmas-Game/
 ## Controls
 - **Desktop**: `ArrowUp` / `W` and `ArrowDown` / `S` to steer, `ArrowRight` / `D` for forward surge, `Space` to drop gifts.
 - **Mobile**: Virtual touch joystick + **DROP** button.
-- **Product**: Click or tap `🍫 Chocolate`, `🍪 Biscuits`, or `🧇 Wafers` in the top bar.
+- **Product**: Click or tap ` Chocolate`, ` Biscuits`, or ` Wafers` in the top bar.
 
 ---
 
