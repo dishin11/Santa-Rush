@@ -56,6 +56,6 @@ Christmas-Game/
 ## Winning & Rewards
 - **Win**: `30/30` gifts + `8/8` stars + `1` selected product within `90s` → **YOU WON! FREE DELIVERY** + **₹10–₹20 OFF** on your selected product.
 - **Incomplete**: Missing any target shows **CHRISTMAS MISSION INCOMPLETE** with no reward.
-
+Mayank RAJESH KHUBCHANDANI--
 ---
 
